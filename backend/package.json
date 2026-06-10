@@ -1,0 +1,32 @@
+{
+    "name": "trabalho-final-backend",
+    "version": "1.0.0",
+    "description": "Backend ETL + ML (Bun + Fastify + Mongoose) — Trabalho Final Data Science",
+    "type": "module",
+    "scripts": {
+        "dev": "bun run --watch src/server.ts",
+        "start": "bun run src/server.ts",
+        "etl": "bun run src/scripts/run-etl.ts",
+        "test": "vitest",
+        "test:run": "vitest run",
+        "lint:check": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@fastify/cors": "^10.0.1",
+        "csv-parse": "^5.5.6",
+        "dotenv": "^16.4.5",
+        "fastify": "^5.1.0",
+        "mongoose": "^8.8.3",
+        "pdfkit": "^0.15.1",
+        "reflect-metadata": "^0.2.2",
+        "tsyringe": "^4.8.0",
+        "undici": "^6.21.0",
+        "zod": "^3.23.8"
+    },
+    "devDependencies": {
+        "@types/node": "^22.10.1",
+        "@types/pdfkit": "^0.13.5",
+        "typescript": "^5.7.2",
+        "vitest": "^2.1.8"
+    }
+}
